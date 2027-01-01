@@ -1,0 +1,88 @@
+{
+    "mod": "byNewMix Voiceover",
+    "latest_bundle": "1.0.1",
+    "patch": "1.47.0.0",
+    "components": {
+        "gui": {
+            "name": "byNewMix.voiceover.gui",
+            "version": "1.0.1",
+            "file": "byNewMix.voiceover.gui_1.0.1.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/releases/download/gui-v1.0.1/byNewMix.voiceover.gui_1.0.1.mtmod",
+            "required": true,
+            "own": true,
+            "description": "GUI оболочка мода (настройки, список озвучек)"
+        },
+        "bank": {
+            "name": "newmix.voiceover",
+            "version": "2.0",
+            "file": "newmix.voiceover.2.0.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/releases/download/bank-v2.0/newmix.voiceover_2.0.mtmod",
+            "required": true,
+            "own": true,
+            "description": "Банк озвучки newmix.bnk"
+        },
+        "gameface": {
+            "name": "net.openwg.gameface",
+            "version": "1.2.2",
+            "file": "net.openwg.gameface_1.2.2.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/blob/main/net.openwg.gameface_1.2.2.mtmod",
+            "required": true,
+            "own": false,
+            "description": "Базовая библиотека OpenWG Gameface (интерфейс на HTML/CSS/JS)"
+        },
+        "common": {
+            "name": "net.openwg.common",
+            "version": "2.9.1.0000",
+            "file": "net.openwg.common_2.9.1.0000.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/blob/main/net.openwg/net.openwg.common_2.9.1.0000.mtmod",
+            "required": true,
+            "own": false,
+            "description": "Базовая библиотека OpenWG (загрузка, сеть, аудио, FPS-лимиты, Anti-Lag/Reflex)"
+        },
+        "modslistapi": {
+            "name": "me.poliroid.modslistapi",
+            "version": "1.6.01",
+            "file": "me.poliroid.modslistapi_1.6.01.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/blob/main/me.poliroid.modslistapi_1.6.01.mtmod",
+            "required": true,
+            "own": false,
+            "description": "Кнопка «Список модификаций» в ангаре"
+        },
+        "settingsapi_izeberg": {
+            "name": "izeberg.modssettingsapi",
+            "version": "1.7.0",
+            "file": "izeberg.modssettingsapi_1.7.0.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/blob/main/izeberg.modssettingsapi_1.7.0.mtmod",
+            "required": true,
+            "own": false,
+            "description": "API внутриигровых настроек (izeberg)"
+        },
+        "settingsapi_aslain": {
+            "name": "aslain.modssettingsapi",
+            "version": "1.7.7",
+            "file": "aslain.modssettingsapi_1.7.7.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/blob/main/aslain.modssettingsapi_1.7.7.mtmod",
+            "required": true,
+            "own": false,
+            "description": "API внутриигровых настроек (aslain, улучшенная версия)"
+        },
+        "fix_battleresultscache": {
+            "name": "net.openwg.fix.battleresultscache",
+            "version": "1.9.0",
+            "file": "net.openwg.fix.battleresultscache_1.9.0.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/blob/main/net.openwg/net.openwg.fix.battleresultscache_1.9.0.mtmod",
+            "required": true,
+            "own": false,
+            "description": "Фикс результатов боёв (кэш)"
+        },
+        "fix_battleresultsreplays": {
+            "name": "net.openwg.fix.battleresultsreplays",
+            "version": "1.1.0",
+            "file": "net.openwg.fix.battleresultsreplays_1.1.0.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/blob/main/net.openwg/net.openwg.fix.battleresultsreplays_1.1.0.mtmod",
+            "required": true,
+            "own": false,
+            "description": "Фикс результатов боёв (реплеи)"
+        }
+    }
+}
