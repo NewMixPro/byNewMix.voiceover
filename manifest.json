@@ -1,13 +1,13 @@
 {
     "mod": "byNewMix Voiceover",
-    "latest_bundle": "1.0.1",
+    "latest_bundle": "1.0.2",
     "patch": "1.47.0.0",
     "components": {
         "gui": {
             "name": "byNewMix.voiceover.gui",
-            "version": "1.0.1",
-            "file": "byNewMix.voiceover.gui_1.0.1.mtmod",
-            "url": "https://github.com/NewMixPro/byNewMix.voiceover/releases/download/1.0.1/byNewMix.voiceover.gui_1.0.1.mtmod",
+            "version": "1.0.2",
+            "file": "byNewMix.voiceover.gui_1.0.2.mtmod",
+            "url": "https://github.com/NewMixPro/byNewMix.voiceover/releases/download/gui_1.0.2/byNewMix.voiceover.gui_1.0.2.mtmod",
             "required": true,
             "own": true,
             "description": "GUI оболочка мода (настройки, список озвучек)"
